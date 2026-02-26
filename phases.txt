@@ -1,0 +1,41 @@
+Phase 3: Optimization & AI (Intelligence Layer)
+Deliverables:
+
+Route optimization (shortest path using Dijkstra/A*).
+
+Basic predictive maintenance (e.g., flagging vehicles with low fuel or high usage).
+
+Utilization balancing (avoid overusing one truck).
+
+Real-world mapping: This is where AI and optimization algorithms improve efficiency, reduce costs, and predict failures.
+
+Phase 4: Automation (Orchestration Layer)
+Deliverables:
+
+Bash scripts to run simulation automatically.
+
+Cron jobs to schedule simulation steps and daily report generation.
+
+Real-world mapping: This is the data transmission layer, where systems automatically collect and process data without manual input.
+
+Phase 5: Reporting & Analytics (Insight Layer)
+Deliverables:
+
+SQL queries for utilization, fuel consumption, load cycles.
+
+Python ReportGenerator class to export CSV or text reports.
+
+Optional: Pandas for advanced analytics.
+
+Real-world mapping: This is the reporting layer, where managers get dashboards and KPIs.
+
+Phase 6: User Interface (Presentation Layer)
+Deliverables:
+
+Streamlit dashboard with tabs:
+
+Live Logs → latest vehicle movements.
+
+Utilization Reports → charts of daily performance.
+
+Route Map → optimized paths (if PostGIS or Plotly used).
